@@ -1,0 +1,3 @@
+Para utilização da aplicação o usuário deverá...
+
+![vue](https://github.com/igorsuzuki99/bertoti/blob/1577a2eff722bb06ed9ebdc8fba842673710ac5f/Metodologia/vue.png)
